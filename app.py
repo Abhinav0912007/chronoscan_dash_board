@@ -201,7 +201,8 @@ if not df.empty:
             paper_bgcolor="rgba(0,0,0,0)",
             font=dict(color="#fafafa"),
             xaxis_title="Dice Score",
-            margin=dict(l=0, r=0, t=10, b=0)
+            margin=dict(l=0, r=0, t=10, b=0),
+            barmode='group'
         )
         st.plotly_chart(fig_bar, use_container_width=True)
 
